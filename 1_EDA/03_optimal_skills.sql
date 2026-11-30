@@ -19,3 +19,4 @@ GROUP BY sd.skills
 HAVING skill_count >=100
 ORDER BY optimal_score DESC
 LIMIT 25 ;
+
