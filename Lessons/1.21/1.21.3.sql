@@ -1,0 +1,1 @@
+SELECT * FROM information_schema.schemata WHERE catalog_name = 'company_jobs';
