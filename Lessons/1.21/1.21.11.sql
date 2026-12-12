@@ -1,0 +1,1 @@
+ALTER TABLE  dev.applications_fact RENAME TO internal_applications_fact;

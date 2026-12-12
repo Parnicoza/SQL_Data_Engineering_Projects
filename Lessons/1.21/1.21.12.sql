@@ -1,0 +1,1 @@
+ SELECT * FROM dev.internal_applications_fact;
